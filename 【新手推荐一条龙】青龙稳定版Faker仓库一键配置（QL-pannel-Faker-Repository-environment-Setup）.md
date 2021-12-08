@@ -1,4 +1,4 @@
-【新手推荐一条龙】青龙稳定版Faker仓库一键配置（QL pannel Faker Repository environment Setup）
+
 
 ## 本脚本功能：安装docker 安装2.9.3青龙+CK提交版Ninja（可选） 一键拉取Faker2，3仓库并配置助力
 
