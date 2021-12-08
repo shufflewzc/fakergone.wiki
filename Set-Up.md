@@ -16,13 +16,7 @@ wget -q https://raw.githubusercontents.com/shufflewzc/VIP/main/Scripts/sh/ql.sh 
 
 3、一直按回车
 
-## NvJdc一键配置
-
-```bash
-bash <(curl -sL https://ghproxy.com/https://raw.githubusercontent.com/shufflewzc/normal-shell/main/onekey-install-nvjdc.sh)
-```
-
-## 已安装青龙的用户一键配置代码 配置Faker2仓库助力
+## 已安装青龙的用户一键配置代码 配置Faker2，3仓库助力
 
 ```jsx
 docker exec -it qinglong bash -c "$(curl -fsSL https://ghproxy.com/https://github.com/shufflewzc/VIP/blob/main/Scripts/sh/1customCDN.sh)"
